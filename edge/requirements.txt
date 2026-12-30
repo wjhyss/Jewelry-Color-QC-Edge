@@ -1,0 +1,5 @@
+# RDK X3 板端依赖（不含 torch，板子上不训练）
+# 系统包：sudo apt install -y python3-opencv python3-numpy fonts-noto-cjk
+numpy
+onnxruntime
+Pillow
